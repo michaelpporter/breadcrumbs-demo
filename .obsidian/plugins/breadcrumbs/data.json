@@ -439,7 +439,8 @@
       "trigger": {
         "note_save": false,
         "layout_change": false
-      }
+      },
+      "cache_inline_fields": false
     },
     "list_index": {
       "default_options": {
@@ -485,7 +486,8 @@
         "depth": 5,
         "fields": [],
         "field_group_labels": [],
-        "direction": "LR"
+        "direction": "LR",
+        "semantic_sides": false
       }
     },
     "edge_audit": {
